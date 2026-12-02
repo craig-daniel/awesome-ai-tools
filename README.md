@@ -489,3 +489,4 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 
 created by [Mahsima Dastan](https://github.com/mahseema)
+- [LibreAI](https://libreaihub.com) - A directory of 2,233 verified open-source AI projects with install guides
